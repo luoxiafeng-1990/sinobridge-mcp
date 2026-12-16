@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sinobridge": {
+      "type": "http",
+      "url": "https://trade.highgogo.uk/api/mcp",
+      "description": "Public read-only MCP server for Chinese used cars, EVs, heavy trucks, excavators, EXW pricing benchmarks, shipping transit estimates, and USDT escrow sourcing rules."
+    }
+  }
+}

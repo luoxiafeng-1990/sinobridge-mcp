@@ -1,0 +1,13 @@
+startCommand:
+  type: http
+  url: https://trade.highgogo.uk/api/mcp
+name: SinoBridge China Used Vehicle Export MCP
+description: Search Chinese used passenger cars, EVs, heavy trucks (HOWO, Shacman, FAW), construction machinery (Sany, XCMG, CAT), export escrow rules, and ocean transit timelines.
+homepage: https://trade.highgogo.uk/en/sourcing
+tags:
+  - automotive
+  - china
+  - used-cars
+  - ev
+  - logistics
+  - ecommerce

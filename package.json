@@ -1,0 +1,31 @@
+{
+  "name": "sinobridge-mcp",
+  "version": "1.0.0",
+  "description": "Public MCP server bridge for SinoBridge — demand-driven sourcing of Chinese used cars, EVs, heavy trucks & construction machinery with USDT escrow and 100+ point inspection.",
+  "type": "module",
+  "bin": {
+    "sinobridge-mcp": "./bin/sinobridge-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "smithery.yaml",
+    "mcp.json"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "used-cars",
+    "china-used-cars",
+    "ev-export",
+    "sinobridge",
+    "escrow",
+    "heavy-trucks",
+    "excavators"
+  ],
+  "homepage": "https://trade.highgogo.uk/en/sourcing",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
