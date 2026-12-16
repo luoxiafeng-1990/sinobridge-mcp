@@ -1,4 +1,6 @@
 # SinoBridge Used Car MCP Server · 中国二手车与工程机械出口采购平台 (`https://trade.highgogo.uk`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-luoxiafeng-1990-sinobridge-mcp-e51f3685/badge.svg)](https://www.tensorblock.co/mcp/servers/github-luoxiafeng-1990-sinobridge-mcp-e51f3685)
+
 
 [![luoxiafeng-1990/sinobridge-mcp MCP server](https://glama.ai/mcp/servers/luoxiafeng-1990/sinobridge-mcp/badges/score.svg)](https://glama.ai/mcp/servers/luoxiafeng-1990/sinobridge-mcp)
 [![SinoBridge MCP connector](https://glama.ai/mcp/connectors/io.github.luoxiafeng-1990/sinobridge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luoxiafeng-1990/sinobridge-mcp)
