@@ -1,9 +1,18 @@
-# SinoBridge Used Car MCP Server · 中国二手车出口与工程机械采购平台 (`https://trade.highgogo.uk`)
+# SinoBridge Used Car MCP Server · 中国二手车与工程机械出口采购平台 (`https://trade.highgogo.uk`)
 
+[![luoxiafeng-1990/sinobridge-mcp MCP server](https://glama.ai/mcp/servers/luoxiafeng-1990/sinobridge-mcp/badges/score.svg)](https://glama.ai/mcp/servers/luoxiafeng-1990/sinobridge-mcp)
+[![SinoBridge MCP connector](https://glama.ai/mcp/connectors/io.github.luoxiafeng-1990/sinobridge-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.luoxiafeng-1990/sinobridge-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-china--used--cars--ev--export-0ea5e9)](https://registry.modelcontextprotocol.io/v0/servers?search=china-used-cars)
 [![Awesome MCP PR](https://img.shields.io/badge/Awesome--MCP-TensorBlock%20PR%20%2310038-10b981)](https://github.com/TensorBlock/awesome-mcp-servers/pull/10038)
 
 **SinoBridge** is an open **used car MCP server** and **China used car export platform** (`中国二手车出口平台 / 二手新能源与工程机械反向竞价采购`) built for overseas buyers, AI sourcing agents, and fleet importers looking for verified second-hand cars, EVs, heavy trucks, and construction machinery from China.
+
+## Glama MCP Listing & Online Inspector
+
+Browse tools, check our **Rated A** quality score, and test live in your browser on Glama before installing:
+- **Glama MCP Server**: https://glama.ai/mcp/servers/luoxiafeng-1990/sinobridge-mcp
+- **Glama Remote Connector (Ownership Verified, 100% Uptime)**: https://glama.ai/mcp/connectors/io.github.luoxiafeng-1990/sinobridge-mcp
+- **Glama Online MCP Inspector**: https://glama.ai/mcp/inspector?server=luoxiafeng-1990/sinobridge-mcp
 
 - **Live Website**: https://trade.highgogo.uk  
 - **Demand-Driven Sourcing Catalog (18+ Chinese Export Models)**: https://trade.highgogo.uk/en/sourcing | https://trade.highgogo.uk/zh/sourcing  
