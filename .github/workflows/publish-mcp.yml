@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - server.json
+      - catalog-alias/server.json
       - .github/workflows/publish-mcp.yml
   workflow_dispatch:
 
@@ -20,8 +21,11 @@ jobs:
         run: |
           curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.33/mcp-publisher_linux_amd64.tar.gz | tar -xz mcp-publisher
           chmod +x mcp-publisher
-      - name: Validate and publish server.json
+      - name: Validate and publish server manifests
         run: |
           ./mcp-publisher validate
           ./mcp-publisher login github-oidc
           ./mcp-publisher publish
+          cd catalog-alias
+          ../mcp-publisher validate
+          ../mcp-publisher publish
