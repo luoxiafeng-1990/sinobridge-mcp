@@ -25,7 +25,7 @@ jobs:
         run: |
           ./mcp-publisher validate
           ./mcp-publisher login github-oidc
-          ./mcp-publisher publish
+          ./mcp-publisher publish --skip-existing
           cd catalog-alias
           ../mcp-publisher validate
-          ../mcp-publisher publish
+          ../mcp-publisher publish --skip-existing
