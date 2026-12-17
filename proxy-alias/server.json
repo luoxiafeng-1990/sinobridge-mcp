@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.luoxiafeng-1990/china-xianyu-proxy-buying",
+  "title": "China Xianyu (Goofish) & Ali Auction Proxy Buying (SinoBridge)",
+  "description": "China Xianyu/Goofish & Ali Auction proxy buying, seller consulting, SGS/BV inspection & escrow.",
+  "version": "1.1.0",
+  "websiteUrl": "https://trade.highgogo.uk/en/proxy-buying",
+  "repository": {
+    "url": "https://github.com/luoxiafeng-1990/sinobridge-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trade.highgogo.uk/api/mcp"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.luoxiafeng-1990/sinobridge-mcp",
-  "title": "SinoBridge: China Used Car, EV, Truck, Machinery & Xianyu Proxy Buying",
-  "description": "6 read-only MCP tools for China used cars/EVs/trucks (BYD, HOWO, Sany), Xianyu/Goofish & Ali Auction proxy buying, SGS/BV/CCIC sample reports, 80/20 USDT/T/T/L/C escrow & ocean transit.",
+  "title": "SinoBridge: China Used Cars, EVs, Trucks & Xianyu Proxy Buying",
+  "description": "6 MCP tools: China used BYD/HOWO export, Xianyu & Ali Auction proxy buying, SGS checks & escrow.",
   "version": "1.1.0",
   "websiteUrl": "https://trade.highgogo.uk/en/sourcing",
   "repository": {
