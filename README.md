@@ -15,8 +15,9 @@ Browse tools, check our **Rated A** quality score, and test live in your browser
 - **Glama Online MCP Inspector**: https://glama.ai/mcp/inspector?server=luoxiafeng-1990/sinobridge-mcp
 
 - **Live Website**: https://trade.highgogo.uk  
+- **China Used-Market Proxy Buying, Consulting & Auction Bidding (闲鱼 Xianyu / Goofish / 阿里拍卖 / 瓜子代买·代拍·代咨询)**: https://trade.highgogo.uk/zh/proxy-buying | https://trade.highgogo.uk/en/proxy-buying  
 - **Demand-Driven Sourcing Catalog (18+ Chinese Export Models)**: https://trade.highgogo.uk/en/sourcing | https://trade.highgogo.uk/zh/sourcing  
-- **Verified Operator KYB & WM/T 8-2022 / 9-2022 100+ Point Inspection Spec**: https://trade.highgogo.uk/en/trust-safety#inspection-sample | https://trade.highgogo.uk/zh/trust-safety#inspection-sample  
+- **Verified Operator KYB, Sample Inspection Reports (SGS/BV/CCIC/WM/T) & Escrow**: https://trade.highgogo.uk/en/trust-safety#sample-report | https://trade.highgogo.uk/zh/trust-safety#sample-report
 - **Public MCP Endpoint (Streamable HTTP JSON-RPC 2.0, No Auth)**: `https://trade.highgogo.uk/api/mcp`  
 - **Official MCP Registry IDs**: `io.github.luoxiafeng-1990/china-used-cars-ev-export` & `io.github.luoxiafeng-1990/sinobridge-mcp`
 - **Sourcing Review & Comparison Guide**: https://luoxiafeng-1990.github.io/sinobridge-mcp/
