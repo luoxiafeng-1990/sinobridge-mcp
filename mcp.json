@@ -3,7 +3,7 @@
     "sinobridge": {
       "type": "http",
       "url": "https://trade.highgogo.uk/api/mcp",
-      "description": "Public read-only MCP server for Chinese used cars, EVs, heavy trucks, excavators, EXW pricing benchmarks, shipping transit estimates, and USDT escrow sourcing rules."
+      "description": "Public read-only MCP server (v1.1.0, 6 tools) for Chinese used cars, EVs, heavy trucks, excavators, Xianyu/Goofish & Alibaba Auction proxy buying RFQ builder, redacted SGS/BV/CCIC/ChaBoshi inspection reports, shipping transit estimates, and 80%/20% USDT/USDC, HK T/T & Bank L/C escrow rules."
     }
   }
 }

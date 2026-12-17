@@ -30,7 +30,8 @@ Browse tools, check our **Rated A** quality score, and test live in your browser
 Traditional listing portals depend on static inventory. **SinoBridge** runs a **demand-driven reverse-bidding marketplace**:
 1. Overseas buyers post a **free sourcing request** (`/en/requests/new`) specifying brand, model (e.g., BYD Song Plus DM-i, Toyota Corolla Hybrid, Sinotruk HOWO 6x4, Sany SY215C), budget, and destination port.
 2. Verified Chinese dealers across Tianjin, Shanghai, Jinan, Changsha, Guangzhou, and Ningbo compete with live **EXW China USD quotes** (`domestic CNY ÷ live FX rate`, zero car markup).
-3. Optional **$99 / $199 independent 100+ point field inspection** + **80%/20% USDT/USDC escrow split payout** protects cross-border buyers end-to-end.
+3. Optional **$99 / $199 independent 100+ point field inspection** (with buyer-appointed **SGS / Bureau Veritas (BV) / CCIC / ChaBoshi (查博士)** yard co-inspection supported; see redacted specimens at [`#sample-report`](https://trade.highgogo.uk/en/trust-safety#sample-report)) + **80%/20% USDT/USDC escrow split payout**, **Hong Kong corporate T/T**, or **irrevocable Bank L/C** protects cross-border buyers end-to-end.
+4. **China Second-Hand Market Proxy Buying, Consulting & Auction Bidding (闲鱼 Xianyu / Goofish · 阿里拍卖代买/代拍/代咨询)**: Bilingual Chinese seller consulting & bargaining, deposit-escrowed auction bidding, warehouse QC/consolidation, and international shipping via [`/en/proxy-buying`](https://trade.highgogo.uk/en/proxy-buying) & [`/zh/proxy-buying`](https://trade.highgogo.uk/zh/proxy-buying).
 
 ## Connect in 10 Seconds (Cursor / Codex / Claude Desktop)
 
@@ -51,8 +52,10 @@ Traditional listing portals depend on static inventory. **SinoBridge** runs a **
 node ./bin/sinobridge-mcp.mjs
 ```
 
-## Available Read-Only Tools
-- `search_used_vehicles` — Search live stock + 18 on-demand China export sourcing benchmarks (BYD, Toyota, VW, Chery, Geely, Haval, HOWO, Shacman, FAW, Sany, XCMG, CAT, Electric Tricycles).
-- `get_export_escrow_rules` — Live escrow 80%/20% rules, inspection pricing ($99/$199), and buyer fee cap rules.
+## Available Read-Only Tools (`v1.1.0` — 6 Tools)
+- `search_used_vehicles` — Search live stock + 18 on-demand China export sourcing benchmarks (BYD, Toyota, VW, Chery, Geely, Haval, HOWO, Shacman, FAW, Sany, XCMG, CAT, Electric Tricycles) plus China proxy-buying links.
+- `get_export_escrow_rules` — Live escrow 80%/20% USDT/USDC, HK corporate T/T, and Bank L/C settlement rules, inspection pricing ($99/$199), SGS/BV/CCIC/ChaBoshi co-inspection options, and buyer fee cap rules (<=2%).
 - `estimate_shipping_transit` — Ro-Ro, 40HQ Container, Flat-Rack methods and port transit estimates (Africa, Middle East, Central Asia & Russia, Latin America, Southeast Asia).
-- `list_export_guides` — Multilingual China used-car export guides and customs clearance checklists.
+- `list_export_guides` — Multilingual China used-car, EV, heavy truck, and Xianyu/Goofish proxy-buying export guides and customs clearance checklists.
+- `get_sample_inspection_report` — Redacted EV Blade Battery SOH (`96.4%`) and heavy machinery hydraulic pump (`31.8 MPa`) field inspection specimens, SGS / Bureau Veritas (BV) / CCIC / ChaBoshi (查博士) co-inspection details, Bank L/C options, and direct `#sample-report` links.
+- `build_proxy_buying_rfq_link` — Step-by-step China proxy buying, seller consulting/bargaining, auction bidding, and inspection/consolidation planner for **Xianyu (闲鱼 / Goofish)**, **Alibaba Auction (阿里拍卖)**, **Guazi / Che168**, and **Taobao / 1688** with <=2% escrow fee cap, $99/$199 inspection, 80%/20% USDT/USDC, HK T/T, Bank L/C, and prefilled `/requests/new` & `/proxy-buying` URLs.

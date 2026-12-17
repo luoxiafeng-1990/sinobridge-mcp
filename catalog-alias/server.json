@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.luoxiafeng-1990/china-used-cars-ev-export",
-  "title": "China Used Cars, EVs, Heavy Trucks & Machinery Export (SinoBridge)",
-  "description": "Source BYD, VW ID.4, Toyota, HOWO trucks & Sany excavators from China with 80/20 USDT escrow.",
-  "version": "1.0.0",
+  "title": "China Used Cars, EVs, Heavy Trucks, Machinery & Xianyu Proxy Buying (SinoBridge)",
+  "description": "6 MCP tools for China BYD/HOWO/Sany sourcing, Xianyu/Goofish & Ali Auction proxy buying, SGS/BV/CCIC reports & 80/20 USDT/T/T/L/C escrow.",
+  "version": "1.1.0",
   "websiteUrl": "https://trade.highgogo.uk/en/sourcing",
   "repository": {
     "url": "https://github.com/luoxiafeng-1990/sinobridge-mcp",
