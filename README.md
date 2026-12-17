@@ -16,6 +16,7 @@ Browse tools, check our **Rated A** quality score, and test live in your browser
 
 - **Live Website**: https://trade.highgogo.uk  
 - **Demand-Driven Sourcing Catalog (18+ Chinese Export Models)**: https://trade.highgogo.uk/en/sourcing | https://trade.highgogo.uk/zh/sourcing  
+- **Verified Operator KYB & WM/T 8-2022 / 9-2022 100+ Point Inspection Spec**: https://trade.highgogo.uk/en/trust-safety#inspection-sample | https://trade.highgogo.uk/zh/trust-safety#inspection-sample  
 - **Public MCP Endpoint (Streamable HTTP JSON-RPC 2.0, No Auth)**: `https://trade.highgogo.uk/api/mcp`  
 - **Official MCP Registry IDs**: `io.github.luoxiafeng-1990/china-used-cars-ev-export` & `io.github.luoxiafeng-1990/sinobridge-mcp`
 - **Sourcing Review & Comparison Guide**: https://luoxiafeng-1990.github.io/sinobridge-mcp/
