@@ -53,10 +53,10 @@ Traditional listing portals depend on static inventory. **SinoBridge** runs a **
 node ./bin/sinobridge-mcp.mjs
 ```
 
-## Available Read-Only Tools (`v1.1.0` — 6 Tools)
-- `search_used_vehicles` — Search live stock + 18 on-demand China export sourcing benchmarks (BYD, Toyota, VW, Chery, Geely, Haval, HOWO, Shacman, FAW, Sany, XCMG, CAT, Electric Tricycles) plus China proxy-buying links.
-- `get_export_escrow_rules` — Live escrow 80%/20% USDT/USDC, HK corporate T/T, and Bank L/C settlement rules, inspection pricing ($99/$199), SGS/BV/CCIC/ChaBoshi co-inspection options, and buyer fee cap rules (<=2%).
-- `estimate_shipping_transit` — Ro-Ro, 40HQ Container, Flat-Rack methods and port transit estimates (Africa, Middle East, Central Asia & Russia, Latin America, Southeast Asia).
-- `list_export_guides` — Multilingual China used-car, EV, heavy truck, and Xianyu/Goofish proxy-buying export guides and customs clearance checklists.
-- `get_sample_inspection_report` — Redacted EV Blade Battery SOH (`96.4%`) and heavy machinery hydraulic pump (`31.8 MPa`) field inspection specimens, SGS / Bureau Veritas (BV) / CCIC / ChaBoshi (查博士) co-inspection details, Bank L/C options, and direct `#sample-report` links.
-- `build_proxy_buying_rfq_link` — Step-by-step China proxy buying, seller consulting/bargaining, auction bidding, and inspection/consolidation planner for **Xianyu (闲鱼 / Goofish)**, **Alibaba Auction (阿里拍卖)**, **Guazi / Che168**, and **Taobao / 1688** with <=2% escrow fee cap, $99/$199 inspection, 80%/20% USDT/USDC, HK T/T, Bank L/C, and prefilled `/requests/new` & `/proxy-buying` URLs.
+## Available Read-Only Tools (`v1.1.3` — 6 Tools)
+- `search_used_vehicles` — Search verified Chinese used cars, EVs, heavy trucks, and excavators by brand, year, or EXW USD budget. Use `build_proxy_buying_rfq_link` for Xianyu or Alibaba Auction.
+- `get_export_escrow_rules` — Retrieve 80%/20% USDT/USDC, HK T/T, and Bank L/C escrow terms, `<=2%` platform fee caps, and refund SLAs.
+- `estimate_shipping_transit` — List Ro-Ro, 40HQ container, and 40FR flat-rack ocean transit times from China ports by destination region.
+- `list_export_guides` — List bilingual export guides covering `HS 8703801090` pure EV licensing, `WM/T 9-2022` commercial truck checks, and the 180-day registration rule.
+- `get_sample_inspection_report` — Retrieve redacted BYD Blade Battery SOH (`96.4%`) and excavator hydraulic (`31.8 MPa`) specimen inspection metrics plus SGS/BV/CCIC options.
+- `build_proxy_buying_rfq_link` — Build a proxy buying, seller consulting, or auction bidding plan and prefilled RFQ URL for Xianyu, Ali Auction, Guazi, or 1688.
