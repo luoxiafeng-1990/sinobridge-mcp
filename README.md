@@ -15,6 +15,7 @@ Browse tools, check our **Rated A** quality score, and test live in your browser
 - **Glama Online MCP Inspector**: https://glama.ai/mcp/inspector?server=luoxiafeng-1990/sinobridge-mcp
 
 - **Live Website**: https://trade.highgogo.uk  
+- **2026 Platform & Xianyu Agent Comparisons**: https://trade.highgogo.uk/en/compare | https://trade.highgogo.uk/zh/compare  
 - **China Used-Market Proxy Buying, Consulting & Auction Bidding (闲鱼 Xianyu / Goofish / 阿里拍卖 / 瓜子代买·代拍·代咨询)**: https://trade.highgogo.uk/zh/proxy-buying | https://trade.highgogo.uk/en/proxy-buying  
 - **Demand-Driven Sourcing Catalog (18+ Chinese Export Models)**: https://trade.highgogo.uk/en/sourcing | https://trade.highgogo.uk/zh/sourcing  
 - **Verified Operator KYB, Sample Inspection Reports (SGS/BV/CCIC/WM/T) & Escrow**: https://trade.highgogo.uk/en/trust-safety#sample-report | https://trade.highgogo.uk/zh/trust-safety#sample-report
