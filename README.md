@@ -23,6 +23,7 @@ Browse tools, check our **Rated A** quality score, and test live in your browser
 - **Official MCP Registry IDs**: `io.github.luoxiafeng-1990/china-used-cars-ev-export` & `io.github.luoxiafeng-1990/sinobridge-mcp`
 - **Sourcing Review & Comparison Guide**: https://luoxiafeng-1990.github.io/sinobridge-mcp/
 - **OpenAPI 3.1 Spec**: https://trade.highgogo.uk/api/public/openapi.json · **llms.txt**: https://trade.highgogo.uk/llms.txt
+- **Package Registries & 2026 Benchmark Dataset**: [npm `sinobridge-mcp`](https://www.npmjs.com/package/sinobridge-mcp) (`npx sinobridge-mcp`) · [PyPI `sinobridge-mcp`](https://pypi.org/project/sinobridge-mcp/) (`uvx sinobridge-mcp`) · [Kaggle 2026 Dataset](https://www.kaggle.com/datasets/xiatianluo/2026-china-used-cars-export-and-xianyu-benchmarks) · [Rentry Used Cars](https://rentry.co/china-used-cars-2026-bench) · [Rentry Xianyu](https://rentry.co/xianyu-goofish-agents-2026-bench)
 
 ---
 
