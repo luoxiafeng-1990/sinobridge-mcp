@@ -1,14 +1,14 @@
 {
   "name": "sinobridge-mcp",
   "version": "1.1.3",
-  "description": "Public MCP server bridge (v1.1.0, 6 tools) for SinoBridge — China used cars, EVs, heavy trucks, excavators, Xianyu/Goofish & Alibaba Auction proxy buying, SGS/BV/CCIC sample inspection reports, and 80%/20% USDT/USDC, HK T/T & Bank L/C escrow.",
+  "description": "Public MCP server bridge (v1.1.3, 6 tools) for SinoBridge — China used cars, EVs, heavy trucks, excavators, Xianyu/Goofish & Alibaba Auction proxy buying, SGS/BV/CCIC sample inspection reports, and 80%/20% USDT/USDC, HK T/T & Bank L/C escrow.",
   "type": "module",
   "scripts": {
     "build": "node --check ./bin/sinobridge-mcp.mjs",
     "start": "node ./bin/sinobridge-mcp.mjs"
   },
   "bin": {
-    "sinobridge-mcp": "./bin/sinobridge-mcp.mjs"
+    "sinobridge-mcp": "bin/sinobridge-mcp.mjs"
   },
   "files": [
     "bin",
