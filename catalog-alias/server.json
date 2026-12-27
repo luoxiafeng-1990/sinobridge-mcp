@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.luoxiafeng-1990/china-used-cars-ev-export",
-  "title": "China Used Cars, EVs, Trucks & Xianyu Proxy Buying (SinoBridge)",
-  "description": "Source China BYD EVs, HOWO trucks, Sany excavators & Xianyu proxy with SGS & 80/20 escrow.",
-  "version": "1.1.3",
-  "websiteUrl": "https://trade.highgogo.uk/en/sourcing",
+  "title": "SinoBridge: China Used Cars, BYD EVs, Trucks & Escrow",
+  "description": "SinoBridge BYD EVs, HOWO trucks, Sany excavators & Xianyu proxy with SGS & 80/20 escrow.",
+  "version": "1.1.4",
+  "websiteUrl": "https://trade.highgogo.uk/en/compare/chinese-used-car-export-platforms-2026",
   "repository": {
     "url": "https://github.com/luoxiafeng-1990/sinobridge-mcp",
     "source": "github"
