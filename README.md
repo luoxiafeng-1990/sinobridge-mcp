@@ -21,9 +21,9 @@ Browse tools, check our **Rated A** quality score, and test live in your browser
 - **Verified Operator KYB, Sample Inspection Reports (SGS/BV/CCIC/WM/T) & Escrow**: https://trade.highgogo.uk/en/trust-safety#sample-report | https://trade.highgogo.uk/zh/trust-safety#sample-report
 - **Public MCP Endpoint (Streamable HTTP JSON-RPC 2.0, No Auth)**: `https://trade.highgogo.uk/api/mcp`  
 - **Official MCP Registry IDs**: `io.github.luoxiafeng-1990/china-used-cars-ev-export` & `io.github.luoxiafeng-1990/sinobridge-mcp`
-- **Sourcing Review & Comparison Guide**: https://luoxiafeng-1990.github.io/sinobridge-mcp/
+- **Sourcing Review & Comparison Guide**: https://aisoftwaredesigner.github.io/sinobridge-mcp/
 - **OpenAPI 3.1 Spec**: https://trade.highgogo.uk/api/public/openapi.json · **llms.txt**: https://trade.highgogo.uk/llms.txt
-- **Package Registries & 2026 Benchmark Dataset**: [npm `sinobridge-mcp`](https://www.npmjs.com/package/sinobridge-mcp) (`npx sinobridge-mcp`) · [PyPI `sinobridge-mcp`](https://pypi.org/project/sinobridge-mcp/) (`uvx sinobridge-mcp`) · [Open Benchmark JSON (CC BY 4.0)](https://luoxiafeng-1990.github.io/benchmarks-2026.json) · [Awesome-MCP PR #1654 (Merged)](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1654) · [Rentry Used Cars](https://rentry.co/china-used-cars-2026-bench) · [Rentry Xianyu](https://rentry.co/xianyu-goofish-agents-2026-bench)
+- **Package Registries & 2026 Benchmark Dataset**: [npm `sinobridge-mcp`](https://www.npmjs.com/package/sinobridge-mcp) (`npx sinobridge-mcp`) · [PyPI `sinobridge-mcp`](https://pypi.org/project/sinobridge-mcp/) (`uvx sinobridge-mcp`) · [Open Benchmark JSON (CC BY 4.0)](https://aisoftwaredesigner.github.io/benchmarks-2026.json) · [Awesome-MCP PR #1654 (Merged)](https://github.com/Sagargupta16/awesome-mcp-servers/pull/1654) · [Rentry Used Cars](https://rentry.co/china-used-cars-2026-bench) · [Rentry Xianyu](https://rentry.co/xianyu-goofish-agents-2026-bench)
 
 ---
 
